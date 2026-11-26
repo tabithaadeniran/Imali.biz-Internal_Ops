@@ -1867,6 +1867,80 @@ const GEO = {
     {ll:[-2.290, 29.220], name:'Nyamasheke', province:'Western Province',  density:320,  income:'Low',    hhSize:4.7},
     {ll:[-1.930, 29.430], name:'Rutsiro',    province:'Western Province',  density:280,  income:'Low',    hhSize:4.8},
   ],
+
+  // ── Tourist Attractions & Activities ──────────────────────────────────────
+  touristAttractions: [
+    // National Parks — rendered as semi-transparent polygon + centre marker
+    { type:'park', name:'Volcanoes National Park',
+      sub:'Mountain gorilla trekking · 160 km² · Virunga massif · also golden monkeys, hiking to summit craters',
+      ll:[-1.455, 29.575],
+      poly:[[-1.368,29.447],[-1.374,29.550],[-1.395,29.645],[-1.432,29.710],[-1.490,29.733],[-1.527,29.715],[-1.527,29.470],[-1.502,29.447]] },
+    { type:'park', name:'Nyungwe Forest National Park',
+      sub:'Canopy walk · chimpanzee trekking · 1,019 km² montane forest · 300+ bird species',
+      ll:[-2.490, 29.185],
+      poly:[[-2.280,29.010],[-2.280,29.360],[-2.420,29.405],[-2.555,29.395],[-2.700,29.270],[-2.700,29.010]] },
+    { type:'park', name:'Akagera National Park',
+      sub:'Big Five safari · 1,122 km² · lions, elephants, rhino re-introduced · Lake Ihema boat safaris',
+      ll:[-1.700, 30.780],
+      poly:[[-1.420,30.630],[-1.420,30.930],[-2.000,30.930],[-2.055,30.730],[-1.900,30.620],[-1.420,30.630]] },
+
+    // Adventure & Active
+    { type:'adventure', name:'Congo Nile Trail', sub:'227 km hiking & cycling · Lake Kivu western shore · Rubavu to Rusizi', ll:[-2.060, 29.360] },
+    { type:'adventure', name:'Musanze Lava Caves', sub:'2 km underground lava tunnel · guided tours · Northern Province', ll:[-1.510, 29.600] },
+    { type:'adventure', name:'Lake Burera & Ruhondo', sub:'Twin crater lakes · boat trips · island lodges · Musanze District', ll:[-1.418, 29.838] },
+    { type:'adventure', name:'Rusumo Falls', sub:'Cross-border waterfall · Eastern Province · border with Tanzania', ll:[-2.388, 30.783] },
+    { type:'adventure', name:'Gishwati-Mukura National Park', sub:'Reforested park · chimpanzee trekking · bird watching · Western Province', ll:[-1.830, 29.735] },
+
+    // Lake Kivu
+    { type:'lakeside', name:'Rubavu / Gisenyi Waterfront', sub:'Lake Kivu · beach resorts · water sports · sunset dining · border with DRC', ll:[-1.670, 29.258] },
+    { type:'lakeside', name:'Karongi / Kibuye Peninsulas', sub:'Lake Kivu · scenic peninsula lodges · kayaking · island excursions', ll:[-2.058, 29.348] },
+    { type:'lakeside', name:'Rusizi Bay', sub:'Lake Kivu south · Rusizi River delta · bird watching · hippo spotting', ll:[-2.480, 28.908] },
+
+    // Cultural & Heritage
+    { type:'cultural', name:'Kigali Genocide Memorial', sub:'Gisozi · 250,000+ buried · national memorial · museum & reflection garden', ll:[-1.930, 30.055] },
+    { type:'cultural', name:'Rwanda Art Museum', sub:'Former Presidential Palace · Kanombe · national art & history collection', ll:[-1.964, 30.154] },
+    { type:'cultural', name:'National Museum of Rwanda', sub:'Huye (Butare) · largest ethnographic collection in East Africa', ll:[-2.593, 29.741] },
+    { type:'cultural', name:"King's Palace Museum", sub:'Nyanza · restored royal court · Inyambo royal cattle · traditional architecture', ll:[-2.351, 29.754] },
+    { type:'cultural', name:'Inema Art Centre', sub:'Kimihurura, Kigali · contemporary Rwandan art · café · regular exhibitions', ll:[-1.956, 30.087] },
+    { type:'cultural', name:'Kimironko Market', sub:'Kigali · craft market · textiles · local food · guided cultural tours', ll:[-1.937, 30.102] },
+
+    // Adventure — specific activity sites
+    { type:'adventure', name:'Canopy Treetop Walk (Uwinka)', sub:'Nyungwe · 90 m suspension bridge · forest canopy at 2,500 m · guided · ~3 hr round trip', ll:[-2.482, 29.168] },
+    { type:'adventure', name:'Lake Ihema Boat Safari', sub:'Akagera · hippos, crocodiles, pelicans · sunrise & sunset departures from Akagera Lodge jetty', ll:[-1.740, 30.797] },
+    { type:'adventure', name:'Mount Bisoke Crater Hike', sub:'Volcanoes NP · 3,711 m summit · crater lake at top · ~6 hr return · permit required', ll:[-1.473, 29.628] },
+    { type:'adventure', name:'Mount Karisimbi Summit Trek', sub:'Volcanoes NP · highest peak in Rwanda at 4,507 m · 2-day overnight hike · permit required', ll:[-1.502, 29.512] },
+    { type:'adventure', name:'Rock Climbing — Musanze Hills', sub:'Basalt cliff faces near Musanze · guided sport climbing · half-day & full-day sessions', ll:[-1.500, 29.633] },
+    { type:'adventure', name:'Kimbi-Rugezi Wetlands Bird Walk', sub:'Northern Province · ~350 bird species · crowned crane · black-faced francolin · guided morning walks', ll:[-1.514, 29.735] },
+    { type:'adventure', name:'Virunga Volcano Night Camping', sub:'Volcanoes NP · overnight on Mount Karisimbi · permit + camping gear · RDB regulated', ll:[-1.490, 29.555] },
+
+    // Lake Kivu — specific activities
+    { type:'lakeside', name:'Lake Kivu Kayaking — Rubavu', sub:'Half-day & full-day kayak hire · sunset paddle · island hopping · Rubavu waterfront', ll:[-1.669, 29.254] },
+    { type:'lakeside', name:'Lake Kivu Paddleboarding — Karongi', sub:'SUP lessons & rentals · calm peninsula bay · guided tours to Amahoro Island', ll:[-2.063, 29.355] },
+    { type:'lakeside', name:'Lake Muhazi Watersports', sub:'Eastern Province · sailing, kayaking, bird watching · less visited · sunrise canoe circuit', ll:[-1.847, 30.320] },
+
+    // Cultural — additional sites
+    { type:'cultural', name:'Nyamata Genocide Memorial', sub:'Bugesera · church site · ~10,000 victims · UNESCO-listed · ~40 min from Kigali', ll:[-2.137, 30.095] },
+    { type:'cultural', name:'Murambi Genocide Memorial', sub:'Gikongoro, Southern Province · polytechnic school site · national museum on-site', ll:[-2.456, 29.676] },
+    { type:'cultural', name:'Traditional Dance & Drumming', sub:'Kigali & provincial troupes · Intore warrior dance · drumming performances · available for private bookings', ll:[-1.942, 30.067] },
+    { type:'cultural', name:'Nyanza Royal Tour', sub:'King\'s Palace · Royal Tombs · Inyambo cattle ceremony · combine with Ethnographic Museum in Huye', ll:[-2.355, 29.751] },
+
+    // Urban activities — Kigali
+    { type:'activity', name:'Kigali City Walking Tour', sub:'CBD start · parliament, convention centre, Kimironko market, Gisozi memorial · half-day guided', ll:[-1.944, 30.062] },
+    { type:'activity', name:'Kigali Morning Run', sub:'Kigali Heights / KN road circuit · 5–10 km · local run club meetups most mornings · flat & hilly options', ll:[-1.952, 30.100] },
+    { type:'activity', name:'Cooking Class & Market Tour', sub:'Kimironko market → local kitchen · prepare Rwandan dishes · nyama choma, isombe, ibirayi · 3–4 hr', ll:[-1.938, 30.101] },
+    { type:'activity', name:'Kigali Cycling Tour', sub:'Half-day guided bike tour · Kiyovu hills · Convention Centre · Remera · suit all fitness levels', ll:[-1.960, 30.080] },
+    { type:'activity', name:'Helicopter Scenic Tour', sub:'Kigali base · 30 & 60 min routes · Volcanoes NP from above · Lake Kivu · organised via RwandAir / Akagera Aviation', ll:[-1.968, 30.139] },
+    { type:'activity', name:'Kigali Food & Nightlife Trail', sub:'Kimihurura · Kiyovu · Remera restaurant strips · craft beer · live music · guided evening tour', ll:[-1.954, 30.088] },
+    { type:'activity', name:'Valley Cycling — Tea Plantation Route', sub:'Gisakura area · guided cycling through tea plantations & rural villages · 20–40 km · gravel roads', ll:[-2.100, 29.420] },
+
+    // Agritourism
+    { type:'agritourism', name:'Gisakura Tea Estate', sub:'Nr Nyungwe · guided plantation tours · tasting · forest-edge setting', ll:[-2.489, 29.175] },
+    { type:'agritourism', name:'Kitabi Tea Estate', sub:'Nyungwe corridor · guided factory tour · tasting · rolling plantation views', ll:[-2.509, 29.296] },
+    { type:'agritourism', name:'Sorwathe Tea Factory', sub:'Kinihira · Northern Province · tea factory tours · highland scenery', ll:[-1.569, 29.956] },
+    { type:'agritourism', name:'Dukunde Kawa Coffee Co-op', sub:'Musasa, Gakenke · award-winning specialty coffee · farm-to-cup tours', ll:[-1.618, 29.667] },
+    { type:'agritourism', name:'Kinunu Coffee Farm Tour', sub:'Rutsiro District · Western Province · small-holder farms · fermentation process · Lake Kivu backdrop', ll:[-1.933, 29.472] },
+    { type:'agritourism', name:'Nyungwe Coffee Project', sub:'Nyamasheke · specialty arabica · forest-edge farms · community-run · combine with Nyungwe NP visit', ll:[-2.411, 29.218] },
+  ],
 };
 
 // ══════════════════════════════════════════════════════════════════════════════
@@ -2636,6 +2710,28 @@ const BUILDERS = {
     mkCircle(d.ll, '#6a1b9a', 9, `<strong>⬡ ${d.name}</strong><br><span style="opacity:.6">${d.sub}</span>`)
   )),
 
+  tourist_attractions: () => {
+    const TYPE_COLOR = { park:'#2e7d32', adventure:'#00897b', lakeside:'#0288d1', cultural:'#c8521a', agritourism:'#6a9f35', activity:'#7b1fa2' };
+    const TYPE_ICON  = { park:'🌿', adventure:'🥾', lakeside:'🚣', cultural:'🏛', agritourism:'🌱', activity:'⚡' };
+    const group = L.layerGroup();
+    GEO.touristAttractions.forEach(d => {
+      const col  = TYPE_COLOR[d.type] || '#4caf50';
+      const icon = TYPE_ICON[d.type]  || '📍';
+      const tip  = `<strong>${icon} ${d.name}</strong><br><span style="opacity:.6">${d.sub}</span>`;
+      if (d.poly) {
+        group.addLayer(
+          L.polygon(d.poly, { color: col, weight: 1.5, opacity: 0.7, fillColor: col, fillOpacity: 0.10, dashArray: '6 4' })
+           .bindTooltip(tip, { sticky: true, direction: 'top' })
+        );
+      }
+      group.addLayer(
+        L.circleMarker(d.ll, { radius: d.poly ? 7 : 8, fillColor: col, color: '#fff', weight: 1.5, opacity: 0.9, fillOpacity: d.poly ? 1.0 : 0.80 })
+         .bindTooltip(tip, { sticky: false, direction: 'top', offset: [0, -4] })
+      );
+    });
+    return group;
+  },
+
   material_factories: () => L.layerGroup(GEO.factories.map(d =>
     L.circleMarker(d.ll, { radius:9, fillColor:d.color, color:'#fff', weight:1.5, opacity:0.9, fillOpacity:0.88 })
      .bindTooltip(`<strong>🏭 ${d.name}</strong><br><span style="opacity:.6">${d.sub}</span>`, {sticky:false,direction:'top',offset:[0,-6]})
@@ -2791,9 +2887,10 @@ const LAYER_GROUPS = [
     id: 'geography', label: 'Geography & Environment', color: '#4db6ac', expanded: false,
     layers: [
       { id:'topography',         label:'Topography',                  desc:'Lakes, volcanoes & rivers — Rwanda\'s "Thousand Hills"',    color:'#006064', opacity:80, visible:false, leaflet:null },
-      { id:'natural_resources',  label:'Natural Resources',           desc:'Minerals, methane reserves & hydropower corridors',         color:'#6a1b9a', opacity:80, visible:false, leaflet:null },
-      { id:'material_factories', label:'Building Material Factories', desc:'Cement, brick & steel plants — logistics & cost mapping',   color:'#4e342e', opacity:80, visible:false, leaflet:null },
-      { id:'planning_overlays',  label:'Planning Overlays',           desc:'Wetlands, slopes, disaster risk, incentive & tourism zones', color:'#b0bec5', opacity:70, visible:false, leaflet:null },
+      { id:'natural_resources',   label:'Natural Resources',           desc:'Minerals, methane reserves & hydropower corridors',                     color:'#6a1b9a', opacity:80, visible:false, leaflet:null },
+      { id:'material_factories', label:'Building Material Factories', desc:'Cement, brick & steel plants — logistics & cost mapping',               color:'#4e342e', opacity:80, visible:false, leaflet:null },
+      { id:'tourist_attractions',label:'Tourist Attractions',         desc:'National parks · cultural sites · adventure activities · urban experiences · agritourism — 40+ visitor destinations & activities across Rwanda · colour-coded by type', color:'#2e7d32', opacity:80, visible:false, leaflet:null },
+      { id:'planning_overlays',  label:'Planning Overlays',           desc:'Wetlands, slopes, disaster risk, incentive & tourism zones',             color:'#b0bec5', opacity:70, visible:false, leaflet:null },
     ]
   },
 
